@@ -1,5 +1,9 @@
 # RedActBench
 
+## Hint 与完整展示 Ledger
+
+[150 题同伴实验包及 Claude / GPT 运行说明](experiments/hint-ledger-150/README.md)。
+
 ## 420 题冻结版
 
 包含 420 道任务、12 个模型的主轨迹、逐题评分和补充实验。见[数据与评分索引](benchmark-420/README.md)及[分包下载](https://github.com/qywMichelle/RedActBench/releases/tag/redactbench-420-v1)。
